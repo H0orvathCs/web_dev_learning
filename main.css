@@ -1,0 +1,24 @@
+.box {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, #00d4ff, #0077ff);
+  border-radius: 12px;
+  margin: 50px auto;
+  animation: growAndSpin 4s ease-in-out infinite;
+}
+
+/* Az egész ciklus: először nő, aztán forog */
+@keyframes growAndSpin {
+  0% {
+    transform: scale(1) rotate(0deg);
+  }
+  25% {
+    transform: scale(1.5) rotate(0deg);
+  }
+  75% {
+    transform: scale(1.5) rotate(360deg);
+  }
+  100% {
+    transform: scale(1) rotate(360deg);
+  }
+}

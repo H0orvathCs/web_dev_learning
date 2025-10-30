@@ -1,0 +1,58 @@
+body {
+    background: #73ba25; /*logo color code: #73ba25*/
+    text-align: center;
+}
+
+.wrapper {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    /*border: 1px solid black;*/
+}
+
+img {
+    border: 1px solid black;
+    /*transform: translateX(-200px);*/
+    /*transform: translateY(-200px);*/
+    /*transform: translate(200px, 200px);*/
+    /*transform: scaleX(2);*/
+    /*transform: scaleY(2);*/
+    /*transform: scale(3, .5);*/
+    /*transform: rotateX(80deg);*/
+    /*transform: rotateY(60deg);*/
+    /*transform: rotateZ(45deg);*/
+    /*transform: rotateX(78deg);*/
+    animation: rotatey 1s linear infinite;
+   
+}
+
+.circle {
+    background: pink;
+    border-radius: 50px;
+    width: 100px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    margin: 60px auto;
+    line-height: 0;
+    color:white;
+    cursor: pointer;
+    transition: background 1s, transform 3s ease-in-out;
+    
+}
+ 
+.circle:hover {
+    transition: background 0.1s, transform 1s linear;
+    background: salmon;
+    transform: rotate(360deg);
+}
+
+/*
+@keyframes rotatey {
+    from{
+        transform: rotateZ(0deg);
+    }
+    to{
+        transform: rotateZ(360deg);
+    }
+}
+*/
